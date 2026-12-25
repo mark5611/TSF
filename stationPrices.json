@@ -1,17 +1,17 @@
 {
   "Avanti": {
-    "Diesel": 1.944,
+    "Diesel": 1.934,
     "Premium Diesel": 2.119,
-    "Super E10": 1.634
+    "Super E10": 1.624
   },
   "Eni": {
     "Diesel": 1.944,
-    "Super E10": 1.634
+    "Super E10": 1.624
   },
   "SHELL": {
     "Diesel": 1.989,
     "Premium Diesel": 2.284,
-    "Super 100+": 1.844,
-    "Super E10": 1.654
+    "Super 100+": 1.834,
+    "Super E10": 1.644
   }
 }
